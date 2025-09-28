@@ -9,18 +9,21 @@ public class App {
     }
 
     public static void main(String[] args) {
-        System.out.println(new App().getGreeting());
+        //System.out.println(new App().getGreeting());
         StandardCalculator calc = new StandardCalculator();
-        int result1 =calc.add(2, 2);
-        System.out.println(" The value of added number is : "+result1);
+        calc.add(2, 2);
+        calc.printResult();
 
-        int result2 =calc.subtract(2, 2);
-        System.out.println(" The value of added number is : "+result2);
+        calc.subtract(2, 2);
+        calc.printResult();
 
-        int result3 =calc.multiply(2, 2);
-        System.out.println(" The value of added number is : "+result3);
+        calc.multiply(2, 2);
+        calc.printResult();
 
-        float result4 =calc.divide(2, 0);
-        System.out.println(" The value of added number is : "+result4);
+
+        calc.divide(10, 2);
+        calc.printResult();
+
+        calc.clearResult();
     }
 }

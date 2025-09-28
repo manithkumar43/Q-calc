@@ -25,5 +25,14 @@ public class App {
         calc.printResult();
 
         calc.clearResult();
+
+        System.out.println(new App().getGreeting());
+
+        ScientificCalculator cal = new ScientificCalculator();
+
+        int result= cal.modulo(10, 2);
+
+        System.out.println("modulo =" + result);
+        
     }
 }
